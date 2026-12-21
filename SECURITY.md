@@ -1,41 +1,56 @@
-<!-- BEGIN MICROSOFT SECURITY.MD V0.0.7 BLOCK -->
+# Security Policy
 
-## Security
+The maintainers of this project take the security and privacy of users, research
+participants, and repository data seriously.
 
-Microsoft takes the security of our software products and services seriously, which includes all source code repositories managed through our GitHub organizations, which include [Microsoft](https://github.com/Microsoft), [Azure](https://github.com/Azure), [DotNet](https://github.com/dotnet), [AspNet](https://github.com/aspnet), [Xamarin](https://github.com/xamarin), and [our GitHub organizations](https://opensource.microsoft.com/).
+## Reporting a Vulnerability
 
-If you believe you have found a security vulnerability in any Microsoft-owned repository that meets [Microsoft's definition of a security vulnerability](https://aka.ms/opensource/security/definition), please report it to us as described below.
+**Do not disclose suspected vulnerabilities through public GitHub issues,
+discussions, pull requests, or social media.**
 
-## Reporting Security Issues
+If private vulnerability reporting is enabled for this repository, use
+**Report a vulnerability** from the repository's **Security** tab. Otherwise,
+contact the repository owner privately through GitHub and request a secure
+channel. Do not include credentials, tokens, personal data, or exploit payloads
+in an initial public message.
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+A useful report includes:
 
-Instead, please report them to the Microsoft Security Response Center (MSRC) at [https://msrc.microsoft.com/create-report](https://aka.ms/opensource/security/create-report).
+- A description of the issue and why it is security-sensitive
+- Affected files, branches, tags, commits, URLs, or components
+- Reproduction steps and required configuration
+- A minimal proof of concept or logs, if safe to provide
+- The likely impact and any known mitigations
+- Whether the report contains personal or sensitive data
 
-If you prefer to submit without logging in, send email to [secure@microsoft.com](mailto:secure@microsoft.com).  If possible, encrypt your message with our PGP key; please download it from the [Microsoft Security Response Center PGP Key page](https://aka.ms/opensource/security/pgpkey).
+Please include only the data necessary to reproduce and assess the issue.
+Obtain explicit permission before testing systems or data that you do not own.
 
-You should receive a response within 24 hours. If for some reason you do not, please follow up via email to ensure we received your original message. Additional information can be found at [microsoft.com/msrc](https://aka.ms/opensource/security/msrc). 
+## Response Expectations
 
-Please include the requested information listed below (as much as you can provide) to help us better understand the nature and scope of the possible issue:
+The maintainers will acknowledge the report, confirm the affected scope, and
+discuss remediation or mitigation privately. Response and resolution times may
+vary based on severity and available resources. We will credit researchers only
+when they agree to public attribution.
 
-  * Type of issue (e.g. buffer overflow, SQL injection, cross-site scripting, etc.)
-  * Full paths of source file(s) related to the manifestation of the issue
-  * The location of the affected source code (tag/branch/commit or direct URL)
-  * Any special configuration required to reproduce the issue
-  * Step-by-step instructions to reproduce the issue
-  * Proof-of-concept or exploit code (if possible)
-  * Impact of the issue, including how an attacker might exploit the issue
+## Coordinated Disclosure
 
-This information will help us triage your report more quickly.
+Please keep vulnerability details confidential until a fix or mitigation is
+available and the maintainers agree that public disclosure is appropriate.
+Where no response or resolution is possible, disclosure should occur only after
+reasonable notice and with the minimum technical detail needed to inform users.
 
-If you are reporting for a bug bounty, more complete reports can contribute to a higher bounty award. Please visit our [Microsoft Bug Bounty Program](https://aka.ms/opensource/security/bounty) page for more details about our active programs.
+## Safe-Handling Expectations
 
-## Preferred Languages
+- Do not access, modify, or delete data outside the scope of this project.
+- Do not attempt denial-of-service, social engineering, or persistence.
+- Do not submit real credentials, secrets, or personal information.
+- Redact sensitive values from screenshots, logs, captures, and reports.
+- Report accidental exposure immediately so it can be contained and rotated.
 
-We prefer all communications to be in English.
+## Scope
 
-## Policy
-
-Microsoft follows the principle of [Coordinated Vulnerability Disclosure](https://aka.ms/opensource/security/cvd).
-
-<!-- END MICROSOFT SECURITY.MD BLOCK -->
+This policy applies to the source and public artifacts maintained in this
+repository. Third-party services, hosted systems, and external dependencies are
+covered only by their own security policies. The maintainers do not authorize
+testing against third-party infrastructure or production systems.
